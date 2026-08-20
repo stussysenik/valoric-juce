@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/s3nik/Desktop/valoric-juce/build/cmake_install.cmake",
+		"/Users/s3nik/Desktop/valoric-juce/build/JUCE/cmake_install.cmake",
+		"/Users/s3nik/Desktop/valoric-juce/build/JUCE/modules/cmake_install.cmake",
+		"/Users/s3nik/Desktop/valoric-juce/build/JUCE/extras/Build/cmake_install.cmake",
+		"/Users/s3nik/Desktop/valoric-juce/build/JUCE/extras/Build/juceaide/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+cd2dcc4c7febf82fe5d87c51cb3d7bc9 valoric_artefacts/JuceLibraryCode/valoric/PkgInfo
